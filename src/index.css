@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Confirmed Brand Colours from manchesterdeck.co.uk & Logo */
+  --color-brand-amber: #FF9900;
+  --color-brand-gold: #F5C557;
+  --color-brand-timber: #473822;
+  --color-brand-ink: #1A1A1A;
+  --color-brand-charcoal: #222222;
+  --color-brand-body: #333333;
+  --color-brand-muted: #999999;
+  --color-brand-surface: #F5F5F5;
+  --color-brand-border: #E8E8E8;
+
+  /* Proposed Complementary Architectural Neutrals */
+  --color-canvas-warm: #FAFAF8;
+  --color-studio-dark: #141210;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-brand-body);
+    background-color: var(--color-canvas-warm);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-brand-ink);
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

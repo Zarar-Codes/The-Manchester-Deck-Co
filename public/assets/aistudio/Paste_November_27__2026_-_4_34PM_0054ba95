@@ -1,0 +1,1065 @@
+# THE MANCHESTER DECK CO — PREMIUM WEBSITE REDESIGN
+
+Act as a senior digital agency, e-commerce UX specialist, conversion strategist, brand designer, and expert front-end developer.
+
+Redesign the existing website for **The Manchester Deck Co Ltd**, a specialist timber decking supplier and decking design and installation company.
+
+Website: https://manchesterdeck.co.uk/
+
+Instagram: https://www.instagram.com/the_manchester_deck_co/
+
+Facebook: https://www.facebook.com/TheManchesterDeckCompanyLtd/
+
+The objective is to create a premium, modern, conversion-focused website that clearly separates two different customer journeys:
+
+1. Customers who want a professionally designed and installed decking project.
+2. Customers who want to purchase decking materials, timber, fixings, cladding, screening and related products.
+
+These are different buying intentions. The homepage must make the distinction immediately obvious.
+
+Build one complete, long-scrolling homepage only. Do not create additional routes or separate pages. All navigation should scroll to relevant homepage sections. Product browsing and purchase interactions may connect to the existing shop functionality where required.
+
+---
+
+# 1. FIRST STEP — INSPECT THE EXISTING BRAND
+
+Before designing anything:
+
+- Inspect the existing website and logo.
+- Review the current typography, colours, imagery and visual identity.
+- Inspect the product photography and completed installation projects.
+- Extract the actual brand colours from the logo and website assets.
+- Identify primary, secondary, accent, background and text colours.
+- Record exact HEX values where reliably possible.
+- Preserve the existing brand identity while improving its visual consistency.
+
+Do not invent official brand colours.
+
+If exact HEX values cannot be extracted, state that limitation and propose a restrained palette that complements the existing logo. Clearly distinguish proposed colours from confirmed brand colours.
+
+Do not replace the company identity with a generic decking contractor template.
+
+# 2. BUSINESS POSITIONING
+
+The Manchester Deck Co combines three capabilities:
+
+- Design.
+- Supply.
+- Installation.
+
+The company specialises in Southern Yellow Pine timber decking and related outdoor timber structures, serving both private and commercial customers.
+
+Its history dates back to 1998. The existing website explains that founder Chris Lowe was inspired by Australia's outdoor-living culture and began sourcing Southern Yellow Pine from the United States because quality timber was difficult to find in the UK.
+
+The company now focuses on supplying timber and components to commercial and private customers, alongside selected installation projects.
+
+Use this genuine history to establish a distinctive brand position.
+
+Suggested core positioning:
+
+**Premium Timber. Thoughtful Design. Expert Installation.**
+
+The website should communicate that customers can either buy materials or work with the company on a complete decking project.
+
+# 3. VISUAL DIRECTION
+
+Create a premium visual identity inspired by:
+
+- Contemporary outdoor architecture.
+- High-end timber products.
+- Australian outdoor-living design.
+- Architectural decking and garden structures.
+- Premium building-material suppliers.
+
+The design should feel:
+
+- Architectural.
+- Natural.
+- Confident.
+- Premium.
+- Technical.
+- Practical.
+- Modern.
+- Established.
+
+Use:
+
+- Strong timber photography.
+- Beautiful outdoor installations.
+- Large editorial headlines.
+- Refined product photography.
+- Clean navigation.
+- Generous whitespace.
+- Asymmetrical image layouts.
+- Sophisticated typography.
+- Clear product information.
+- Subtle motion.
+- Strong visual differentiation between installation and supply services.
+
+Typography direction:
+
+- Headings: a bold contemporary display font.
+- Body: clean sans-serif such as Inter or DM Sans.
+- Product information: highly readable, with clear price and specification hierarchy.
+
+Avoid:
+
+- Generic garden-service website aesthetics.
+- Excessive green gradients.
+- Unnecessary leaf illustrations.
+- Cheap stock photographs.
+- Excessive rounded cards.
+- Decorative elements that interfere with product browsing.
+- Overly complicated animations.
+- Crowded product grids.
+
+The design should feel like an established specialist timber company, not a small generic handyman service.
+
+# 4. HEADER AND NAVIGATION
+
+Create a clean, premium navigation system.
+
+Include:
+
+- Original company logo.
+- Home.
+- Installation.
+- Timber & Products.
+- Projects.
+- About.
+- Contact.
+
+Add a clearly visible **Shop Products** action.
+
+Add a separate **Request an Installation Quote** CTA.
+
+Include appropriate e-commerce utilities where the existing shop supports them:
+
+- Search.
+- Account.
+- Shopping basket.
+- Quote list, if supported by the existing functionality.
+
+Do not invent non-functional shopping-basket or account interactions.
+
+The navigation must make the distinction between buying products and arranging an installation immediately clear.
+
+Desktop:
+- Spacious header.
+- Strong logo placement.
+- Clear service and shop navigation.
+- Separate installation and shopping actions.
+
+Mobile:
+- Compact navigation.
+- Clear Shop Products option.
+- Clear Installation Enquiry option.
+- Accessible menu.
+- Easy access to the existing shopping functionality.
+
+Use a sticky header with subtle transitions.
+
+# 5. HERO SECTION — TWO CLEAR CUSTOMER PATHWAYS
+
+Create a visually strong hero that immediately explains what the business offers.
+
+Suggested headline:
+
+**Build Better Outdoor Spaces with Premium Timber.**
+
+Supporting copy:
+
+"From beautifully designed decking installations to premium Southern Yellow Pine timber and components, The Manchester Deck Co helps homeowners, builders and trade professionals create lasting outdoor spaces."
+
+Below the headline, create two distinct, visually balanced customer pathways.
+
+## PATHWAY A — DECKING DESIGN & INSTALLATION
+
+Visual:
+- Large image of a completed timber decking installation.
+- Show the finished outdoor environment.
+- Use a real company project photograph.
+
+Heading:
+
+**Looking for a Complete Decking Installation?**
+
+Description:
+
+"Planning a new garden deck or outdoor timber structure? Explore our design and installation service, from initial advice and site survey through to materials and construction."
+
+CTA: **Explore Installation**
+
+Secondary CTA: **Request a Site Survey**
+
+## PATHWAY B — BUY TIMBER & DECKING MATERIALS
+
+Visual:
+- Product-focused photograph of Southern Yellow Pine decking boards, timber sections or decking components.
+
+Heading:
+
+**Buying Timber or Decking Materials?**
+
+Description:
+
+"Browse our range of Southern Yellow Pine decking, structural timber, fixings, cladding, screening and woodcare products for your own project."
+
+CTA: **Shop Products**
+
+Secondary CTA: **Browse Timber**
+
+These two pathways must be visually distinct.
+
+Do not combine both CTAs into one generic "Get in Touch" button.
+
+The first screen should allow visitors to identify their buying intention without reading the entire homepage.
+
+# 6. TRUST AND EXPERIENCE STRIP
+
+Create a compact credibility section below the hero.
+
+The existing website displays:
+
+- 900+ completed projects.
+- 25+ years of experience.
+- Crafting outdoor spaces since 1998.
+
+Before publishing:
+
+- Verify the 900+ project figure.
+- Confirm what counts as a completed project.
+- Confirm the experience claim and whether it refers to the founder, company or combined team.
+- Ensure the figures are still current.
+
+Do not automatically change 25+ to 30+ simply because the business has existed since 1998.
+
+Once verified, present these details in a refined horizontal statistics section.
+
+Avoid oversized animated counters that distract from the content.
+
+# 7. CUSTOMER TYPE SECTION
+
+The homepage must explicitly explain who the company serves.
+
+Create a dedicated section:
+
+**Different Projects. The Same Commitment to Quality Timber.**
+
+Build three customer categories.
+
+## A. Homeowners
+
+For people who want to improve their gardens and outdoor living spaces.
+
+Relevant needs:
+
+- New timber decking.
+- Raised decking areas.
+- Garden structures.
+- Outdoor entertaining areas.
+- Decking replacement.
+- Timber materials for DIY projects.
+
+Primary action: **Plan Your Garden Deck**
+
+## B. Builders and Landscapers
+
+For professionals sourcing quality timber and decking components.
+
+Relevant needs:
+
+- Structural timber.
+- Decking boards.
+- Fixings.
+- Screening.
+- Cladding.
+- Bulk or project-specific material requirements.
+
+Primary action: **Browse Trade Materials**
+
+Do not invent trade discounts or account benefits.
+
+## C. Commercial Clients and Contractors
+
+For larger decking and outdoor timber projects.
+
+Relevant needs:
+
+- Commercial decking installations.
+- Timber supply.
+- Architectural timber structures.
+- Project-specific material sourcing.
+- Installation coordination.
+
+Primary action: **Discuss a Commercial Project**
+
+Do not imply every commercial project is accepted. Keep the wording consistent with the company's actual project selection.
+
+# 8. INSTALLATION SERVICE — COMPLETE CUSTOMER JOURNEY
+
+Create a dedicated, visually rich installation section.
+
+Suggested heading:
+
+**From First Ideas to Finished Decking.**
+
+Explain the company's installation service in a clear sequence.
+
+## Stage 1 — Initial Enquiry
+
+The customer explains:
+
+- Their property.
+- The intended decking area.
+- Their preferred style.
+- Their intended use.
+- Any initial dimensions or photographs.
+
+CTA: **Discuss Your Project**
+
+## Stage 2 — Site Survey and Consultation
+
+The company offers a free site survey and no-obligation quotation according to its existing homepage.
+
+Explain that the survey helps assess:
+
+- Available space.
+- Ground conditions.
+- Access.
+- Layout.
+- Height and level changes.
+- Material requirements.
+- Practical installation considerations.
+
+Do not promise a site visit in every location unless confirmed.
+
+## Stage 3 — Design and Material Selection
+
+Explain how the customer can discuss:
+
+- Decking layout.
+- Board direction.
+- Timber grade.
+- Finishing details.
+- Screening.
+- Steps and transitions.
+- Other outdoor structures.
+
+Use material samples or close-up product photography if available.
+
+## Stage 4 — Quotation and Project Agreement
+
+Explain that the customer receives a quotation based on the agreed project scope and requirements.
+
+Show a clear distinction between:
+
+- Material costs.
+- Installation costs.
+- Additional structures.
+- Delivery or transport charges, where applicable.
+
+Do not invent installation prices.
+
+## Stage 5 — Installation
+
+Explain that the agreed work is completed by the company's installation team or trusted installation partners, depending on the project.
+
+The existing company describes working with trusted teams it has helped train.
+
+Do not claim that every installation is carried out by directly employed staff.
+
+## Stage 6 — Completion and Aftercare
+
+Explain the handover and provide practical aftercare guidance for the installed timber.
+
+Link to the appropriate care products and maintenance advice where supported.
+
+The process should be visual, easy to understand and reassuring.
+
+# 9. SOUTHERN YELLOW PINE — SIGNATURE MATERIAL
+
+Southern Yellow Pine should be a major differentiator throughout the website.
+
+Create a premium editorial section:
+
+**Why We Build with Southern Yellow Pine.**
+
+Explain the company's history of sourcing Southern Yellow Pine and why it uses the material for decking and outdoor timber structures.
+
+Use accurate, customer-friendly information.
+
+Potential topics:
+
+- Timber strength.
+- Appearance and grain.
+- Available grades.
+- Treatment.
+- Structural applications.
+- Suitability for decking and outdoor structures.
+- Finishing and maintenance.
+
+The existing website describes Southern Yellow Pine as a renewable timber and discusses its sourcing, durability and cost advantages.
+
+Do not make unsupported claims such as:
+
+- Every product is FSC-certified.
+- Every timber product is carbon neutral.
+- The timber is maintenance-free.
+- Every installation will last a specified number of decades.
+- Southern Yellow Pine is superior to every alternative.
+
+If sourcing certifications are mentioned, verify the specific supplier and product documentation first.
+
+Use real close-up timber photography to communicate grain, colour, texture and finish.
+
+# 10. PRODUCT CATEGORIES — CLEAR E-COMMERCE ORGANISATION
+
+Create a visually organised product section.
+
+The existing store contains categories including:
+
+- Decking.
+- Dimensional timber.
+- Deck screws and fixings.
+- Cladding.
+- Timber screening.
+- Woodcare products.
+- Brushes.
+- Brazilian slate.
+
+Organise these into clear customer-facing categories.
+
+## A. Timber Decking
+
+Include:
+
+- Southern Yellow Pine decking boards.
+- Clear-grade decking.
+- Radius-edge decking.
+- Anti-slip insert options, where available.
+
+## B. Structural and Dimensional Timber
+
+Include:
+
+- Structural timber sections.
+- Posts.
+- Framing timber.
+- Different grades and dimensions.
+- Other available dimensional timber.
+
+## C. Decking Fixings
+
+Include:
+
+- Stainless-steel decking screws.
+- Fixings.
+- Related installation accessories.
+
+## D. Cladding and Timber Screening
+
+Include:
+
+- Timber cladding.
+- Screening boards.
+- Battens.
+- Related timber products.
+
+## E. Woodcare and Maintenance
+
+Include:
+
+- Deck oils.
+- Stains.
+- Sealants.
+- Cleaning and maintenance products.
+- Brushes and accessories.
+
+## F. Other Materials
+
+Include Brazilian slate and other currently available products only where the existing shop confirms stock and availability.
+
+Each category should have:
+
+- Strong product or material image.
+- Clear category name.
+- Concise explanation.
+- Shop category CTA.
+
+Use the actual products and categories from the existing store.
+
+Do not invent product specifications, stock quantities or available sizes.
+
+# 11. PRODUCT CARDS AND VAT TRANSPARENCY — CRITICAL
+
+The current shop displays prices excluding VAT.
+
+This needs to be made much clearer, particularly for private customers who may assume the displayed price is the final amount payable.
+
+Redesign every product card and product-price presentation.
+
+For each product:
+
+- Display the ex-VAT price.
+- Display the VAT-inclusive price where applicable and correctly calculated.
+- Label both prices clearly.
+- Make the VAT treatment visible before checkout.
+- Keep the distinction consistent across product cards, product details, quote lists, basket and checkout.
+- Never imply that an ex-VAT price is the final consumer price.
+
+Suggested presentation:
+
+**£36.95 ex VAT**
+
+**£44.34 inc VAT**
+
+The example above is a mathematical illustration using 20% VAT, not a claim about a particular product's current price or VAT treatment. Verify the applicable VAT rate and product tax settings before implementation.
+
+Where VAT treatment varies, use the actual product tax configuration.
+
+Do not hardcode a universal VAT rate into every product without checking the shop's tax settings.
+
+Important UX requirements:
+
+- Use a clear typography hierarchy.
+- Make the VAT-inclusive figure easy for private buyers to find.
+- Make ex-VAT pricing easy for trade and business customers to identify.
+- Avoid tiny VAT disclaimers.
+- Never hide VAT information until checkout.
+
+The product page should also clearly show:
+
+- Product title.
+- Product photograph.
+- Dimensions.
+- Timber grade.
+- Treatment details.
+- Available options.
+- Price.
+- VAT status.
+- Stock or availability status, if connected to live inventory.
+- Delivery or collection information.
+- Product description.
+- Relevant accessories.
+
+Do not invent product information.
+
+# 12. SHOPPING AND INSTALLATION ENQUIRIES MUST BE SEPARATE
+
+This is one of the most important changes.
+
+Currently, visitors can be confused between asking about a product and enquiring about a complete installation.
+
+Create two separate enquiry systems.
+
+## SYSTEM A — INSTALLATION ENQUIRY
+
+For customers who want a completed decking project.
+
+Form fields:
+
+- Name.
+- Email.
+- Phone.
+- Property postcode.
+- Residential or commercial.
+- Project type.
+- Approximate decking dimensions.
+- Preferred timber or material.
+- Project description.
+- Optional image upload.
+- Preferred contact method.
+
+CTA: **Request an Installation Quote**
+
+The form should route to the actual installation enquiry destination.
+
+## SYSTEM B — PRODUCT / SUPPLY ENQUIRY
+
+For customers purchasing materials or requesting supply information.
+
+Form fields:
+
+- Name.
+- Business name, optional.
+- Email.
+- Phone.
+- Product or material required.
+- Product quantity.
+- Dimensions or specifications.
+- Delivery postcode.
+- Collection or delivery preference.
+- Additional requirements.
+
+CTA: **Send Product Enquiry**
+
+Where the existing WooCommerce quote-list functionality is available, retain and improve it.
+
+Do not mix installation enquiries into the product quote process.
+
+Do not send product enquiries to an installation-only form.
+
+Do not send installation enquiries into a product shopping basket.
+
+Every CTA must lead to the correct customer journey.
+
+# 13. DELIVERY AND COLLECTION INFORMATION
+
+The existing website provides separate delivery arrangements for smaller products and timber deliveries.
+
+Create a concise delivery section that explains the distinction.
+
+The existing delivery information states:
+
+### Fixings and Deck Care Products
+
+- DPD delivery.
+- Listed UK mainland delivery charge: £9.60 including VAT.
+- Listed delivery charge outside UK mainland, including Scottish Highlands: £15 including VAT.
+- Free delivery for orders over £280 including VAT.
+
+Verify these figures before publishing.
+
+### Timber Deliveries
+
+The existing website explains that timber delivery costs are calculated according to:
+
+- Timber length.
+- Order value.
+- Delivery distance.
+- Delivery timing.
+- Transport requirements.
+
+The business also states that it delivers across mainland UK through its own vehicle and transport partners.
+
+Collection is available by arrangement from the Stockport timber yard.
+
+Do not present timber delivery as having the same flat-rate cost as smaller products.
+
+Make the difference between the two delivery systems obvious.
+
+Add a clear CTA:
+
+**View Delivery Information**
+
+# 14. PROJECT PORTFOLIO
+
+Create a premium visual portfolio of completed decking and outdoor timber projects.
+
+Use actual photographs from the existing website, Instagram and Facebook where authorised.
+
+Show examples of:
+
+- Residential decking.
+- Raised decking.
+- Commercial decking.
+- Garden screening.
+- Timber structures.
+- Decking with steps and transitions.
+- Outdoor entertaining areas.
+- Bespoke timber features.
+
+Each project card should include:
+
+- Strong image.
+- Project category.
+- Location, where confirmed.
+- Short description.
+- Key materials or design features, where known.
+
+Do not invent project details or present stock photography as completed work.
+
+Design the gallery with an editorial layout, varied image sizes and refined hover interactions.
+
+Suggested heading:
+
+**Built Projects. Real Outdoor Spaces.**
+
+CTA: **Discuss a Similar Project**
+
+# 15. PRODUCT EDUCATION AND BUYING GUIDANCE
+
+Create a section that helps customers choose the right materials.
+
+Suggested heading:
+
+**Choose the Right Timber for Your Project.**
+
+Explain the practical considerations:
+
+- Board dimensions.
+- Timber grade.
+- Structural requirements.
+- Surface finish.
+- Treatment.
+- Fixings.
+- Installation method.
+- Maintenance requirements.
+
+Use the existing product descriptions and technical specifications as the source of truth.
+
+Do not invent load ratings, engineering properties, structural guarantees or treatment standards.
+
+Where products are described as C24 graded or UC4 treated, use that terminology only for the products whose specifications actually confirm it.
+
+Add a CTA:
+
+**Need Help Choosing?**
+
+This should lead to a product enquiry, not an installation enquiry.
+
+# 16. AFTERCARE AND MAINTENANCE
+
+Create a useful section explaining how customers can maintain their timber decking.
+
+The existing website discusses:
+
+- Cleaning.
+- Deck oils.
+- Stains.
+- Sealants.
+- Weathering.
+- Moisture exposure.
+- Mould.
+- UV exposure.
+- Optional maintenance support through trusted partners.
+
+Explain how suitable aftercare can help preserve the timber's appearance and condition.
+
+Include a visual product pathway:
+
+1. Clean the timber.
+2. Inspect the surface.
+3. Select suitable treatment.
+4. Apply according to the product instructions.
+5. Maintain periodically as required.
+
+Do not prescribe a universal maintenance schedule for all products and installations.
+
+Use the manufacturer's product instructions.
+
+Include relevant woodcare products from the existing shop.
+
+CTA: **Shop Woodcare Products**
+
+# 17. ABOUT THE COMPANY
+
+Create a distinctive company story section.
+
+Suggested heading:
+
+**Built on a Passion for Outdoor Living.**
+
+Use the company's existing history:
+
+- Founder Chris Lowe was inspired by outdoor-living culture in Australia.
+- The company was established in 1998.
+- Chris identified a lack of quality timber options in the UK.
+- The company began sourcing Southern Yellow Pine from the United States in 1999.
+- The business developed its supply, design and installation offering.
+- It now works with private and commercial customers and trusted installation partners.
+
+Keep the story concise, visual and credible.
+
+Do not invent additional founder details or company milestones.
+
+Use genuine founder or team photographs where available.
+
+# 18. TRUST AND CUSTOMER REVIEWS
+
+Use genuine customer feedback already displayed on the existing website or sourced from verified review platforms.
+
+The homepage currently includes Google reviews describing:
+
+- Decking and fence-screening installations.
+- Customer service.
+- Product purchasing.
+- Helpful advice.
+- Installation-team professionalism.
+- Delivery support.
+
+Use genuine reviews without changing their meaning.
+
+Do not invent names, ratings or testimonials.
+
+Make the distinction between product customers and installation customers where relevant.
+
+Use an elegant testimonial layout.
+
+Suggested heading:
+
+**Trusted for Materials, Advice and Workmanship.**
+
+# 19. CONTACT AND CONVERSION SECTION
+
+Create a final section with two clear actions.
+
+Suggested heading:
+
+**What Are You Planning to Build?**
+
+Supporting copy:
+
+"Whether you need premium timber for your own project or want a complete decking installation, our team can help you identify the right next step."
+
+Two separate contact panels:
+
+### Need a Decking Installation?
+
+CTA: **Request an Installation Quote**
+
+### Looking for Timber or Products?
+
+CTA: **Make a Product Enquiry**
+
+Display verified contact details from the existing website.
+
+The current website lists:
+
+- Phone: 0161 706 2801.
+- Mobile: 07989 764 932.
+- Email: andi@manchesterdeck.co.uk.
+- Office address: 161 Ullswater Road, Flixton, Manchester, M41 8SW.
+- Timber yard: Unit 14, Swifts Yard, Higher Bury Street, Stockport, SK4 1BJ.
+
+The office and timber yard are different locations.
+
+Clearly label them.
+
+The timber yard is available by prior arrangement. Do not imply unrestricted walk-in access.
+
+Verify current contact details before publication.
+
+# 20. FOOTER
+
+Create a structured footer with:
+
+- Original company logo.
+- Short business description.
+- Installation services.
+- Product categories.
+- Shop navigation.
+- Delivery information.
+- Contact details.
+- Office address.
+- Timber yard address, clearly identified.
+- Instagram.
+- Facebook.
+- Terms and conditions.
+- Privacy policy.
+- Copyright notice.
+
+Keep installation and product enquiry links separate.
+
+# 21. COPYWRITING AND CONTENT QUALITY
+
+Rewrite the homepage copy to improve clarity and professionalism.
+
+Use natural British English.
+
+Requirements:
+
+- Clear and concise sentences.
+- Correct spelling and punctuation.
+- Consistent terminology.
+- Accurate technical descriptions.
+- No repetitive marketing phrases.
+- No keyword stuffing.
+- Customer-focused writing.
+- Distinct language for private buyers, trade customers and installation customers.
+
+Avoid generic copy such as:
+
+"Transform your outdoor oasis."
+
+"Your dream garden starts here."
+
+"Unmatched quality and unbeatable prices."
+
+Use specific descriptions of the products, material expertise and installation process.
+
+Do not invent:
+
+- Discounts.
+- Product availability.
+- Installation pricing.
+- Trade account benefits.
+- Guarantees.
+- Delivery promises.
+- Customer numbers.
+- Project outcomes.
+
+# 22. MOTION AND INTERACTIONS
+
+Use subtle, premium interactions:
+
+- Smooth scrolling.
+- Sticky navigation transitions.
+- Refined image reveals.
+- Subtle project-gallery hover states.
+- Product-card interactions.
+- Elegant CTA hover effects.
+- Smooth section transitions.
+- Clear visual feedback for product and installation pathways.
+
+Do not let animations slow down product browsing or interfere with checkout.
+
+Respect reduced-motion preferences.
+
+# 23. RESPONSIVE DESIGN
+
+Build for:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Mobile requirements:
+
+- Clear separation between Shop and Installation.
+- Readable product pricing.
+- Prominent VAT-inclusive prices.
+- Easy product category navigation.
+- Clear product enquiry buttons.
+- Simple installation enquiry forms.
+- Touch-friendly product controls.
+- No horizontal overflow.
+- Properly cropped product images.
+- Fast loading.
+
+Do not simply shrink the desktop layout. Recompose the customer journeys for mobile.
+
+# 24. IMAGE QUALITY AND PERFORMANCE — MANDATORY
+
+Use genuine company photography and product images wherever possible.
+
+Prioritise:
+
+- Completed timber decking projects.
+- Southern Yellow Pine boards.
+- Timber close-ups.
+- Structural timber sections.
+- Decking installation work.
+- Outdoor timber structures.
+- Screening and fencing.
+- Product photography.
+- Woodcare products.
+
+Do not represent stock or generated imagery as actual completed projects.
+
+Image optimisation requirements:
+
+- Use WebP or AVIF where supported.
+- Compress images without visible quality loss.
+- Resize images to their actual display dimensions.
+- Implement responsive `srcset` and `sizes`.
+- Lazy-load below-the-fold images.
+- Do not lazy-load the primary hero image.
+- Prioritise only the true Largest Contentful Paint image.
+- Set image width, height or aspect ratio to prevent layout shifts.
+- Use appropriately sized product thumbnails.
+- Load full-resolution images only when needed.
+- Avoid oversized image downloads.
+- Avoid duplicate downloads.
+- Use CDN image transformations where available.
+- Test on mobile and slower connections.
+
+Product imagery must remain sharp enough to communicate timber grain, board finish and product details.
+
+# 25. E-COMMERCE AND TECHNICAL IMPLEMENTATION
+
+The existing website uses an online product catalogue and quote functionality.
+
+Preserve existing product data and working shop functionality.
+
+Do not build a fake storefront with static product cards.
+
+Where existing WooCommerce functionality is available:
+
+- Preserve product IDs.
+- Preserve product variations.
+- Preserve existing product descriptions.
+- Preserve stock information.
+- Preserve working basket and checkout.
+- Preserve the quote-list functionality.
+- Preserve delivery configuration.
+- Preserve tax settings.
+- Preserve existing product URLs where possible.
+
+VAT requirements:
+
+- Ensure tax is calculated using the actual store configuration.
+- Display ex-VAT and VAT-inclusive pricing clearly.
+- Ensure product cards, product details, quote lists and checkout use consistent tax information.
+- Do not hardcode tax calculations independently of the e-commerce platform.
+- Do not show misleading final prices.
+- Test the customer journey as both a private buyer and a business buyer.
+
+Enquiry requirements:
+
+- Installation enquiry and product enquiry must remain separate.
+- Both forms must submit to real configured endpoints.
+- Validate required fields.
+- Include spam protection.
+- Display clear success and error messages.
+- Do not fake successful submissions.
+
+SEO requirements:
+
+- Semantic HTML.
+- One clear H1.
+- Logical heading hierarchy.
+- Descriptive page title.
+- Meta description.
+- Descriptive image alt text.
+- Canonical URL.
+- Open Graph metadata.
+- Product structured data where appropriate.
+- Organisation or LocalBusiness structured data using verified information.
+- Accessible navigation.
+- Keyboard support.
+- Proper form labels.
+- Fast page loading.
+- No broken links.
+
+# 26. FINAL QUALITY CONTROL
+
+Before completing the redesign, confirm:
+
+- The original brand identity is preserved.
+- The design feels premium and established.
+- Installation and product customers are separated immediately.
+- The homepage clearly explains both buying journeys.
+- The installation process is understandable.
+- Product categories are visually organised.
+- Product prices clearly show VAT status.
+- VAT-inclusive prices are correctly calculated.
+- Delivery pricing is accurately presented.
+- Office and timber yard locations are clearly distinguished.
+- Product and installation enquiry forms are separate.
+- Existing e-commerce functionality still works.
+- Product variations and stock data are preserved.
+- Real completed projects are showcased.
+- Southern Yellow Pine is positioned as a signature material.
+- Company history is accurate.
+- Reviews are genuine.
+- All copy has been proofread.
+- Mobile layouts work correctly.
+- Images are optimised.
+- No fake products, prices, reviews or claims have been added.
+
+# FINAL CREATIVE DIRECTION
+
+The final website must communicate three things immediately:
+
+1. **Want a complete decking project?** The Manchester Deck Co can help with design, materials and installation.
+2. **Want to buy timber and decking products?** The company has a specialist product range and supply capability.
+3. **Want advice?** Customers can reach the correct team through a clearly organised enquiry journey.
+
+Make the website visually memorable, but prioritise customer clarity.
+
+The most important design decision is to stop treating product buyers and installation customers as one audience.
+
+Build two clear conversion journeys under one consistent premium brand.

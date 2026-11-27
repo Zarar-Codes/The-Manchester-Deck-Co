@@ -1,0 +1,6 @@
+{
+  "name": "The Manchester Deck Co — Timber Decking & Southern Yellow Pine Specialists",
+  "description": "Design, supply, and installation of Southern Yellow Pine timber decking, structural timber, fixings, cladding, screening, and woodcare from The Manchester Deck Co Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
